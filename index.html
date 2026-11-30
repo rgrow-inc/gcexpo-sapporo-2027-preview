@@ -10,9 +10,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&amp;family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" rel="stylesheet">
-    <script type="module" crossorigin src="./assets/home-DuCxeROa.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/navigation-BPeUreaO.js">
-    <link rel="stylesheet" crossorigin href="./assets/navigation-Bm2gxXJq.css">
+    <script type="module" crossorigin src="./assets/home-D9p6YmuG.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/marquee-B99y6CIv.js">
+    <link rel="stylesheet" crossorigin href="./assets/marquee-pXWshzDm.css">
   </head>
   <body id="top">
     <a class="skip-link" href="#main">本文へ</a>
@@ -75,6 +75,10 @@
           <div class="about-imprint-origin">
             <svg class="about-imprint" viewBox="0 0 631 135" width="631" height="135" aria-hidden="true" focusable="false">
               <defs>
+                <filter id="text-outline">
+                  <feMorphology in="SourceGraphic" operator="dilate" radius="1" result="expanded"/>
+                  <feComposite in="expanded" in2="SourceAlpha" operator="out"/>
+                </filter>
                 <image id="about-imprint-art" href="images/logo_gcexpo.svg" width="631" height="135"/>
                 <clipPath id="about-imprint-left"><rect x="-316" y="-316" width="631.5" height="767"/></clipPath>
                 <clipPath id="about-imprint-right"><rect x="315.5" y="-316" width="631.5" height="767"/></clipPath>
@@ -139,16 +143,14 @@
               </header>
               <div class="program-grid">
                 <button class="event-card" type="button" data-program="career" aria-haspopup="dialog" aria-labelledby="card-career-title" data-reveal>
-                  <span class="event-card-media">
-                    <img src="images/job-fair.webp" alt="" loading="lazy" decoding="async">
-                    <span class="event-card-heading">
-                      <span class="event-card-label" lang="en"><span class="reveal-line" data-reveal="wipe"><span>JOB FAIR</span></span></span>
-                      <strong id="card-career-title"><span class="reveal-line reveal-line-delayed" data-reveal="wipe"><span>合同企業説明会</span></span></strong>
-                    </span>
-                    <span class="event-card-actions">
-                      <span class="event-card-number" aria-hidden="true">01</span>
-                      <span class="event-card-more" lang="en" aria-hidden="true">VIEW MORE</span>
-                    </span>
+                  <img class="event-card-photo" src="images/job-fair.webp" alt="" loading="lazy" decoding="async">
+                  <span class="event-card-heading">
+                    <span class="event-card-label" lang="en"><span class="reveal-line" data-reveal="wipe"><span>JOB FAIR</span></span></span>
+                    <strong id="card-career-title"><span class="reveal-line reveal-line-delayed" data-reveal="wipe"><span>合同企業説明会</span></span></strong>
+                  </span>
+                  <span class="event-card-actions">
+                    <span class="event-card-number" aria-hidden="true">01</span>
+                    <span class="event-card-more" lang="en" aria-hidden="true">VIEW MORE</span>
                   </span>
                   <span class="event-card-copy">
                     <span class="event-card-tag">企業説明</span>
@@ -156,16 +158,14 @@
                   </span>
                 </button>
                 <button class="event-card" type="button" data-program="tournament" aria-haspopup="dialog" aria-labelledby="card-tournament-title" data-reveal>
-                  <span class="event-card-media">
-                    <img src="images/school-battle.webp" alt="" loading="lazy" decoding="async">
-                    <span class="event-card-heading">
-                      <span class="event-card-label" lang="en"><span class="reveal-line" data-reveal="wipe"><span>APEX SCHOOL<br>BATTLE</span></span></span>
-                      <strong id="card-tournament-title"><span class="reveal-line reveal-line-delayed" data-reveal="wipe"><span>APEX<wbr><span class="event-title-phrase">学校対抗戦</span></span></span></strong>
-                    </span>
-                    <span class="event-card-actions">
-                      <span class="event-card-number" aria-hidden="true">02</span>
-                      <span class="event-card-more" lang="en" aria-hidden="true">VIEW MORE</span>
-                    </span>
+                  <img class="event-card-photo" src="images/school-battle.webp" alt="" loading="lazy" decoding="async">
+                  <span class="event-card-heading">
+                    <span class="event-card-label" lang="en"><span class="reveal-line" data-reveal="wipe"><span>APEX SCHOOL<br>BATTLE</span></span></span>
+                    <strong id="card-tournament-title"><span class="reveal-line reveal-line-delayed" data-reveal="wipe"><span>APEX<wbr><span class="event-title-phrase">学校対抗戦</span></span></span></strong>
+                  </span>
+                  <span class="event-card-actions">
+                    <span class="event-card-number" aria-hidden="true">02</span>
+                    <span class="event-card-more" lang="en" aria-hidden="true">VIEW MORE</span>
                   </span>
                   <span class="event-card-copy">
                     <span class="event-card-tag">チーム対抗</span>
@@ -173,16 +173,14 @@
                   </span>
                 </button>
                 <button class="event-card" type="button" data-program="seminar" aria-haspopup="dialog" aria-labelledby="card-seminar-title" data-reveal>
-                  <span class="event-card-media">
-                    <img src="images/career-bg-photo.jpg" alt="" loading="lazy" decoding="async">
-                    <span class="event-card-heading">
-                      <span class="event-card-label" lang="en"><span class="reveal-line" data-reveal="wipe"><span>BUSINESS<br>SEMINAR</span></span></span>
-                      <strong id="card-seminar-title"><span class="reveal-line reveal-line-delayed" data-reveal="wipe"><span>ビジネス<wbr>セミナー</span></span></strong>
-                    </span>
-                    <span class="event-card-actions">
-                      <span class="event-card-number" aria-hidden="true">03</span>
-                      <span class="event-card-more" lang="en" aria-hidden="true">VIEW MORE</span>
-                    </span>
+                  <img class="event-card-photo" src="images/career-bg-photo.jpg" alt="" loading="lazy" decoding="async">
+                  <span class="event-card-heading">
+                    <span class="event-card-label" lang="en"><span class="reveal-line" data-reveal="wipe"><span>BUSINESS<br>SEMINAR</span></span></span>
+                    <strong id="card-seminar-title"><span class="reveal-line reveal-line-delayed" data-reveal="wipe"><span>ビジネス<wbr>セミナー</span></span></strong>
+                  </span>
+                  <span class="event-card-actions">
+                    <span class="event-card-number" aria-hidden="true">03</span>
+                    <span class="event-card-more" lang="en" aria-hidden="true">VIEW MORE</span>
                   </span>
                   <span class="event-card-copy">
                     <span class="event-card-tag">業界トーク</span>
@@ -190,16 +188,14 @@
                   </span>
                 </button>
                 <button class="event-card" type="button" data-program="exhibition" aria-haspopup="dialog" aria-labelledby="card-exhibition-title" data-reveal>
-                  <span class="event-card-media">
-                    <img src="images/photo-2.webp" alt="" loading="lazy" decoding="async">
-                    <span class="event-card-heading">
-                      <span class="event-card-label" lang="en"><span class="reveal-line" data-reveal="wipe"><span>SCHOOL<br>EXHIBITION</span></span></span>
-                      <strong id="card-exhibition-title"><span class="reveal-line reveal-line-delayed" data-reveal="wipe"><span>ゲーム／イラスト<br>学校展示</span></span></strong>
-                    </span>
-                    <span class="event-card-actions">
-                      <span class="event-card-number" aria-hidden="true">04</span>
-                      <span class="event-card-more" lang="en" aria-hidden="true">VIEW MORE</span>
-                    </span>
+                  <img class="event-card-photo" src="images/photo-2.webp" alt="" loading="lazy" decoding="async">
+                  <span class="event-card-heading">
+                    <span class="event-card-label" lang="en"><span class="reveal-line" data-reveal="wipe"><span>SCHOOL<br>EXHIBITION</span></span></span>
+                    <strong id="card-exhibition-title"><span class="reveal-line reveal-line-delayed" data-reveal="wipe"><span>ゲーム／イラスト<br>学校展示</span></span></strong>
+                  </span>
+                  <span class="event-card-actions">
+                    <span class="event-card-number" aria-hidden="true">04</span>
+                    <span class="event-card-more" lang="en" aria-hidden="true">VIEW MORE</span>
                   </span>
                   <span class="event-card-copy">
                     <span class="event-card-tag">学生作品</span>
@@ -269,7 +265,7 @@
           </div>
           <span class="side-event-card-detail">
             <span><b lang="en" aria-hidden="true">DETAIL</b><span id="side-backstage-detail">企画の詳細を見る</span></span>
-            <span class="side-event-card-arrow" aria-hidden="true">↗</span>
+            <span class="series-cta-arrow side-event-card-arrow" aria-hidden="true"></span>
           </span>
         </a>
 
@@ -290,7 +286,7 @@
           </div>
           <span class="side-event-card-detail">
             <span><b lang="en" aria-hidden="true">DETAIL</b><span id="side-meetup-detail">企画の詳細を見る</span></span>
-            <span class="side-event-card-arrow" aria-hidden="true">↗</span>
+            <span class="series-cta-arrow side-event-card-arrow" aria-hidden="true"></span>
           </span>
         </a>
       </section>
@@ -306,21 +302,8 @@
               <span><span class="reveal-line" data-reveal="wipe"><span>2027.</span></span></span><strong><span class="reveal-line reveal-line-delayed" data-reveal="wipe"><span>01.24</span></span></strong><b lang="en">SUN</b>
             </time>
           </header>
-          <div class="timetable-toolbar">
-            <div class="timetable-switch" role="tablist" aria-label="タイムテーブルの表示形式" data-tablist hidden>
-              <button type="button" id="timeline-tab" role="tab" aria-controls="timeline-panel" aria-selected="true">TIMELINE</button>
-              <button type="button" id="schedule-list-tab" role="tab" aria-controls="schedule-list-panel" aria-selected="false" tabindex="-1">LIST</button>
-            </div>
-          </div>
-          <div class="timetable-panels">
-            <div id="timeline-panel" role="tabpanel" aria-labelledby="timeline-tab">
-              <p class="schedule-scroll-note" id="schedule-scroll-note" hidden><span aria-hidden="true">↔</span> 横にスワイプしてほかの企画を見る</p>
-              <div class="schedule-scroll" role="region" aria-label="4企画の開催枠" tabindex="0" data-lenis-prevent-horizontal></div>
-            </div>
-            <div id="schedule-list-panel" role="tabpanel" aria-labelledby="schedule-list-tab" inert>
-              <ul class="schedule-list"></ul>
-            </div>
-          </div>
+          <p class="schedule-scroll-note" id="schedule-scroll-note" hidden><span aria-hidden="true">↔</span> 横にスワイプしてほかの企画を見る</p>
+          <div class="schedule-scroll" role="region" aria-label="4企画の開催枠" tabindex="0" data-lenis-prevent-horizontal></div>
           <noscript><p class="section-note">タイムテーブルの表示にはJavaScriptが必要です。</p></noscript>
         </div>
       </section>
@@ -566,15 +549,12 @@
                 <dd>
                   <p><strong>TKPガーデンシティ PREMIUM札幌大通</strong></p>
                   <p class="venue-fact-note">〒060-0061 北海道札幌市中央区南1条西1-8-2 高桑ビル</p>
-                  <a class="venue-fact-link" href="https://www.google.com/maps/search/?api=1&amp;query=TKP%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%E3%82%B7%E3%83%86%E3%82%A3PREMIUM%E6%9C%AD%E5%B9%8C%E5%A4%A7%E9%80%9A">Google マップ <span aria-hidden="true">↗</span></a>
+                  <a class="venue-fact-link" href="https://www.google.com/maps/search/?api=1&amp;query=TKP%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%E3%82%B7%E3%83%86%E3%82%A3PREMIUM%E6%9C%AD%E5%B9%8C%E5%A4%A7%E9%80%9A">Google マップ <span class="series-cta-arrow" aria-hidden="true"></span></a>
                 </dd>
               </div>
               <div><dt>イベント名</dt><dd>GCEXPO 2027 feat. ALGS Sapporo</dd></div>
               <div><dt>参加費</dt><dd>調整中</dd></div>
               <div><dt>対象</dt><dd>参加条件は企画ごとにご案内します</dd></div>
-              <div><dt>主催</dt><dd>FENNEL / UNIVERS</dd></div>
-              <div><dt>共同運営</dt><dd>札幌商工会議所</dd></div>
-              <div><dt>後援</dt><dd>札幌市・北海道新聞</dd></div>
               <div>
                 <dt>アクセス</dt>
                 <dd>
@@ -740,13 +720,14 @@
     </main>
 
     <footer class="site-footer site-footer-main" id="footer">
-      <div class="footer-ticker reveal-line reveal-wide" lang="en" aria-hidden="true" data-reveal="wipe">
+      <div class="footer-ticker reveal-line reveal-wide" data-marquee="55" lang="en" aria-hidden="true" data-reveal="wipe">
         <div>
-          <div class="footer-ticker-track">
-            <span>SEE YOU IN SAPPORO <b>●</b> 2027.01.24 SUN <b>●</b> TKP GARDEN CITY PREMIUM SAPPORO ODORI <b>●</b></span>
-            <span>SEE YOU IN SAPPORO <b>●</b> 2027.01.24 SUN <b>●</b> TKP GARDEN CITY PREMIUM SAPPORO ODORI <b>●</b></span>
-            <span>SEE YOU IN SAPPORO <b>●</b> 2027.01.24 SUN <b>●</b> TKP GARDEN CITY PREMIUM SAPPORO ODORI <b>●</b></span>
-            <span>SEE YOU IN SAPPORO <b>●</b> 2027.01.24 SUN <b>●</b> TKP GARDEN CITY PREMIUM SAPPORO ODORI <b>●</b></span>
+          <div class="footer-ticker-track marquee-track">
+            <div class="footer-ticker-cycle">
+              <span>SEE YOU IN SAPPORO</span>
+              <span>2027.01.24 SUN</span>
+              <span>TKP GARDEN CITY PREMIUM SAPPORO ODORI</span>
+            </div>
           </div>
         </div>
       </div>
@@ -770,26 +751,26 @@
               <li class="footer-organizer">
                 <img src="images/logo_fennel.webp" alt="FENNEL" loading="lazy" decoding="async">
                 <div class="footer-organizer-links">
-                  <a href="https://x.com/FENNEL_official" aria-label="FENNEL 公式SNS"><span lang="en">SNS</span><span aria-hidden="true">↗</span></a>
-                  <a href="https://fennel-esports.com/" aria-label="FENNEL 公式サイト"><span lang="en">WEBSITE</span><span aria-hidden="true">↗</span></a>
+                  <a href="https://x.com/FENNEL_official" aria-label="FENNEL 公式SNS"><span lang="en">SNS</span><span aria-hidden="true"><span class="series-cta-arrow"></span></span></a>
+                  <a href="https://fennel-esports.com/" aria-label="FENNEL 公式サイト"><span lang="en">WEBSITE</span><span aria-hidden="true"><span class="series-cta-arrow"></span></span></a>
                 </div>
               </li>
               <li class="footer-organizer">
                 <img src="images/logo_univers.webp" alt="UNIVERS" loading="lazy" decoding="async">
                 <div class="footer-organizer-links">
-                  <a href="https://x.com/univ_game" aria-label="UNIVERS 公式SNS"><span lang="en">SNS</span><span aria-hidden="true">↗</span></a>
-                  <a href="https://univers-gamer.jp/" aria-label="UNIVERS 公式サイト"><span lang="en">WEBSITE</span><span aria-hidden="true">↗</span></a>
+                  <a href="https://x.com/univ_game" aria-label="UNIVERS 公式SNS"><span lang="en">SNS</span><span aria-hidden="true"><span class="series-cta-arrow"></span></span></a>
+                  <a href="https://univers-gamer.jp/" aria-label="UNIVERS 公式サイト"><span lang="en">WEBSITE</span><span aria-hidden="true"><span class="series-cta-arrow"></span></span></a>
                 </div>
               </li>
             </ul>
           </div>
         </div>
+        <div class="footer-bottom">
+          <small>© 2027 FENNEL / UNIVERS</small>
+        </div>
         <div class="footer-brand" data-reveal>
           <img class="footer-wordmark" src="images/logo_gcexpo.svg" width="631" height="135" alt="GCEXPO" loading="lazy">
           <p class="footer-name" lang="en"><span class="reveal-line" data-reveal="wipe"><span>GAMERS’ CAREER EXPO FEAT. ALGS SAPPORO</span></span></p>
-        </div>
-        <div class="footer-bottom">
-          <small>© 2027 FENNEL / UNIVERS</small>
         </div>
       </div>
     </footer>
