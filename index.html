@@ -8,9 +8,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&amp;family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" rel="stylesheet">
-    <script type="module" crossorigin src="./assets/home-Be40_L0D.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/marquee-CupDViUW.js">
-    <link rel="stylesheet" crossorigin href="./assets/marquee-BOKWOM7E.css">
+    <script type="module" crossorigin src="./assets/home-CgIpYRYd.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/marquee-Aox0MR4B.js">
+    <link rel="stylesheet" crossorigin href="./assets/marquee-F165elHk.css">
     <title>GCEXPO札幌2027｜GAMERS’ CAREER EXPO feat. ALGS SAPPORO</title>
     <meta name="description" content="2027年1月24日（日）、TKPガーデンシティPREMIUM札幌大通で開催。合同企業説明会、APEX学校対抗戦、ビジネスセミナー、学生作品展示の内容と参加案内を掲載しています。">
     <meta name="robots" content="noindex">
@@ -603,6 +603,7 @@
             <h2 id="venue-title" lang="en">INFORMATION</h2>
           </header>
           <div class="venue-layout">
+            <img class="venue-visual" src="images/gcexpo-sapporo-2027-kv-fv.webp" width="1440" height="1295" alt="" loading="lazy" decoding="async">
             <dl class="venue-facts">
               <div>
                 <dt>開催日時</dt>
@@ -654,7 +655,7 @@
                 <dt><span aria-hidden="true">Q.</span>参加方法を教えてください。</dt>
                 <dd>
                   <span aria-hidden="true">A.</span>
-                  <span>学生の正式受付は開始前です。受付開始のご案内は<a href="#student-tab">学生エントリー</a>に掲載します。学校対抗戦は、リーダーが<a href="#team-tab">チーム参加</a>から登録した後、メンバー全員が個人エントリーを行ってください。ALGS特別企画の申込方法は<a href="./algs/#entry">特別企画の参加案内</a>をご確認ください。</span>
+                  <span>学生の正式受付は開始前です。受付開始のご案内は<a href="#entry-student">学生エントリー</a>に掲載します。学校対抗戦は、リーダーが<a href="#entry-team">チーム登録</a>をした後、メンバー全員が学生エントリーを行ってください。ALGS特別企画の申込方法は<a href="./algs/#entry">特別企画の参加案内</a>をご確認ください。</span>
                 </dd>
               </div>
               <div>
@@ -679,7 +680,7 @@
               </div>
             </div>
           </div>
-          <p class="entry-intro">個人エントリー、APEX学校対抗戦のチーム参加、その他のお問い合わせはこちら。</p>
+          <p class="entry-intro">参加・来場・出店のお申し込み、お問い合わせはこちらから。</p>
         </header>
         <div class="wrap">
           <div class="entry-layout">
@@ -688,31 +689,37 @@
             </div>
             <p class="entry-notice">共有プレビューのフォームは動作確認用です。テスト用の情報を入力してください。</p>
             <div class="entry-box">
-              <div class="entry-switch" role="tablist" aria-label="エントリーの種類" data-tablist>
-                <button id="student-tab" type="button" role="tab" aria-selected="true" aria-controls="student-panel">
-                  <strong lang="en">STUDENT ENTRY</strong><span>学生の個人エントリー</span>
-                </button>
-                <button id="team-tab" type="button" role="tab" aria-selected="false" aria-controls="team-panel" tabindex="-1">
-                  <strong lang="en">TEAM ENTRY</strong><span>チーム参加</span>
-                </button>
-                <button id="company-tab" type="button" role="tab" aria-selected="false" aria-controls="company-panel" tabindex="-1">
-                  <strong lang="en">CONTACT</strong><span>その他問い合わせ</span>
-                </button>
-              </div>
-              <div class="entry-panel" id="student-panel" role="tabpanel" aria-labelledby="student-tab">
-                <p class="entry-notice">学生の正式受付は開始前です。</p>
+              <div class="entry-panel">
+                <p class="entry-step" id="entry-who-label"><b lang="en">STEP 1</b>あてはまるものを選んでください</p>
+                <div class="entry-options entry-who" role="group" aria-labelledby="entry-who-label">
+                  <button type="button" data-entry-who="student" aria-pressed="true">学生</button>
+                  <button type="button" data-entry-who="visitor" aria-pressed="false">保護者</button>
+                  <button type="button" data-entry-who="exhibitor" aria-pressed="false">企業</button>
+                  <button type="button" data-entry-who="school" aria-pressed="false">学校関係者</button>
+                </div>
+                <p class="entry-other"><button type="button" data-entry-who="other" aria-pressed="false">その他のお問い合わせはこちら</button></p>
+                <div data-entry-kinds>
+                  <p class="entry-step" id="entry-kind-label"><b lang="en">STEP 2</b>お申し込みの種類</p>
+                  <div class="entry-options entry-kind" role="group" aria-labelledby="entry-kind-label">
+                    <button type="button" data-entry-target="entry-student" aria-pressed="true">来場・企画に参加する<small>学生エントリー</small></button>
+                    <button type="button" data-entry-target="entry-team" aria-pressed="false">APEX学校対抗戦に出る<small>チーム登録（リーダー）</small></button>
+                  </div>
+                </div>
+              <div class="entry-form-panel" id="entry-student" data-entry-who="student">
+                <p class="entry-notice">来場・各企画への参加申し込みです。学生の正式受付は開始前です。</p>
                 <!-- preview-only -->
                 <form class="entry-form" method="post" data-entry-type="student">
                   <div class="form-input">
-                    <h3 class="entry-form-title" tabindex="-1"><b lang="en">STUDENT ENTRY FORM</b><span>学生エントリーフォーム</span></h3>
+                    <h3 class="entry-form-title" tabindex="-1"><b lang="en">STUDENT ENTRY FORM</b><span>学生エントリー</span></h3>
                     <div class="form-fields">
-                      <label>氏名 <span>必須</span><input required name="name" placeholder="例）札幌 太郎" autocomplete="name"></label>
+                      <label>氏名 <span>必須</span><input name="name" required placeholder="例）札幌 太郎" autocomplete="name"></label>
                       <label>ふりがな <span class="form-optional">任意</span><input name="kana" placeholder="例）さっぽろ たろう"></label>
-                      <label>学校名 <span>必須</span><input required name="school" placeholder="例）〇〇大学" autocomplete="organization"></label>
+                      <label>学校名 <span>必須</span><input name="school" required placeholder="例）〇〇大学" autocomplete="organization"></label>
                       <label>学部・学科 <span class="form-optional">任意</span><input name="department" placeholder="例）〇〇学部"></label>
-                      <label>メールアドレス <span>必須</span><input required name="email" type="email" placeholder="例）taro@example.com" autocomplete="email"></label>
-                      <label>電話番号 <span class="form-optional">任意</span><input name="phone" type="tel" placeholder="例）090-0000-0000" autocomplete="tel"></label>
+                      <label>区分 <span>必須</span><select name="category" required><option value="">選択してください</option><option>高校生</option><option>大学生</option><option>専門学生</option><option>高専生</option><option>その他</option></select></label>
                       <label>卒業予定年度 <span class="form-optional">任意</span><select name="graduation"><option value="">選択してください</option><option>2027年度</option><option>2028年度</option><option>2029年度</option><option>2030年度以降</option><option>その他</option></select></label>
+                      <label>メールアドレス <span>必須</span><input name="email" required type="email" placeholder="例）taro@example.com" autocomplete="email"></label>
+                      <label>電話番号 <span class="form-optional">任意</span><input name="phone" type="tel" placeholder="例）090-0000-0000" autocomplete="tel"></label>
                       <label>APEX LEGENDS ランク <span class="form-optional">任意</span><select name="rank"><option value="">選択してください</option><option>未プレイ／ランクなし</option><option>ルーキー</option><option>ブロンズ</option><option>シルバー</option><option>ゴールド</option><option>プラチナ</option><option>ダイヤモンド</option><option>マスター</option><option>プレデター</option></select></label>
                     </div>
                     <fieldset>
@@ -726,7 +733,7 @@
                     </fieldset>
                     <div class="form-fields" data-team-code-field hidden>
                       <label class="form-wide">チーム受付ID <span>必須</span><input name="teamId" required disabled aria-describedby="team-id-help" autocapitalize="none" spellcheck="false"></label>
-                      <p class="form-wide" id="team-id-help">リーダーから届いた個人エントリー用リンクを開くと、自動で入力されます。初めてチームを登録する方は<a href="#team-tab">チーム参加へ</a>。</p>
+                      <p class="form-wide" id="team-id-help">リーダーから届いた共有リンクを開くと、自動で入力されます。初めてチームを登録する方は<a href="#entry-team">学校対抗戦のチーム登録へ</a>。</p>
                     </div>
                     <label class="form-consent"><input type="checkbox" name="consent" required value="確認済み">個人情報の取り扱いへの同意</label>
                     <button class="series-cta entry-submit" type="submit" disabled>
@@ -757,19 +764,19 @@
                 </form>
                 <!-- /preview-only -->
               </div>
-              <div class="entry-panel" id="team-panel" role="tabpanel" aria-labelledby="team-tab" hidden>
-                <p class="entry-notice">学校対抗戦はチームで応募します。リーダーがチームを登録し、発行されたリンクからリーダーを含むメンバー全員が個人エントリーを行ってください。</p>
+              <div class="entry-form-panel" id="entry-team" data-entry-who="student" hidden>
+                <p class="entry-notice">APEX学校対抗戦はチームで応募します。リーダーがチームを登録し、発行されたリンクからリーダーを含むメンバー全員が学生エントリーを行ってください。</p>
                 <p class="entry-notice">チームの正式受付は開始前です。</p>
                 <!-- preview-only -->
                 <form class="entry-form" method="post" data-entry-type="team">
                   <div class="form-input">
-                    <h3 class="entry-form-title" tabindex="-1"><b lang="en">TEAM ENTRY FORM</b><span>リーダーによるチーム登録</span></h3>
+                    <h3 class="entry-form-title" tabindex="-1"><b lang="en">TEAM ENTRY FORM</b><span>学校対抗戦のチーム登録（リーダー）</span></h3>
                     <div class="form-fields">
                       <label>チーム名 <span>必須</span><input name="teamName" required></label>
                       <label>応募部門 <span>必須</span><select name="division" required><option value="">選択してください</option><option>高校生の部</option><option>大学・専門学生の部</option></select></label>
                       <label>学校名 <span>必須</span><input name="school" required autocomplete="organization"></label>
                       <label>リーダー氏名 <span>必須</span><input name="name" required autocomplete="name"></label>
-                      <label class="form-wide">リーダーのメールアドレス <span>必須</span><input name="email" type="email" required autocomplete="email"></label>
+                      <label class="form-wide">リーダーのメールアドレス <span>必須</span><input name="email" required type="email" autocomplete="email"></label>
                     </div>
                     <label class="form-consent"><input type="checkbox" name="consent" required value="確認済み">個人情報の取り扱いへの同意</label>
                     <button class="series-cta entry-submit" type="submit" disabled>
@@ -795,27 +802,145 @@
                   </div>
                   <div class="form-complete" hidden>
                     <h3 class="entry-form-title" tabindex="-1">チームを登録しました</h3>
-                    <p>次のリンクをメンバーに共有してください。リーダーも同じリンクから個人エントリーを行ってください。</p>
+                    <p>次のリンクをメンバーに共有してください。リーダーも同じリンクから学生エントリーを行ってください。</p>
                     <div class="form-fields"><label class="form-wide">メンバー共有用リンク<input type="url" data-member-url readonly></label></div>
-                    <a class="button button-dark" data-member-link href="#student-tab">個人エントリーに進む</a>
+                    <a class="button button-dark" data-member-link href="#entry-student">学生エントリーに進む</a>
                     <button class="button button-dark" type="button" data-entry-edit>新しく入力する</button>
                   </div>
                 </form>
                 <!-- /preview-only -->
               </div>
-              <div class="entry-panel" id="company-panel" role="tabpanel" aria-labelledby="company-tab" hidden>
+              <div class="entry-form-panel" id="entry-visitor" data-entry-who="visitor" hidden>
+                <p class="entry-notice">お子さまの付き添い・見学で来場される方の登録です。</p>
+                <form class="entry-form" method="post" data-entry-type="visitor">
+                  <div class="form-input">
+                    <h3 class="entry-form-title" tabindex="-1"><b lang="en">VISITOR ENTRY FORM</b><span>保護者の来場登録</span></h3>
+                    <div class="form-fields">
+                      <label>お名前 <span>必須</span><input name="name" required autocomplete="name"></label>
+                      <label>来場人数 <span>必須</span><select name="count" required><option value="">選択してください</option><option>1人</option><option>2人</option><option>3人</option><option>4人以上</option></select></label>
+                      <label>メールアドレス <span>必須</span><input name="email" required type="email" autocomplete="email"></label>
+                      <label>お子さまの学校名 <span class="form-optional">任意</span><input name="childSchool"></label>
+                      <label class="form-wide">ご質問など <span class="form-optional">任意</span><textarea name="message" rows="4"></textarea></label>
+                    </div>
+                    <label class="form-consent"><input type="checkbox" name="consent" required value="確認済み">個人情報の取り扱いへの同意</label>
+                    <button class="series-cta entry-submit" type="submit" disabled>
+                      <span class="series-cta-face">
+                        <span class="series-cta-label"><b lang="en">CONFIRM</b><span>入力内容を確認</span></span>
+                        <span class="series-cta-arrow" aria-hidden="true"></span>
+                      </span>
+                    </button>
+                  </div>
+                  <div class="form-confirmation" hidden>
+                    <h3 class="entry-form-title" tabindex="-1">入力内容の確認</h3>
+                    <dl class="form-review"></dl>
+                    <p role="status" data-entry-status></p>
+                    <div class="form-actions">
+                      <button class="button button-dark" type="button" data-entry-edit>入力に戻る</button>
+                      <button class="series-cta entry-submit" type="button" data-entry-confirm>
+                        <span class="series-cta-face">
+                          <span class="series-cta-label"><b lang="en">SEND</b><span>送信する</span></span>
+                          <span class="series-cta-arrow" aria-hidden="true"></span>
+                        </span>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="form-complete" hidden>
+                    <h3 class="entry-form-title" tabindex="-1">来場登録を受け付けました</h3>
+                    <button class="button button-dark" type="button" data-entry-edit>新しく入力する</button>
+                  </div>
+                </form>
+              </div>
+              <div class="entry-form-panel" id="entry-exhibitor" data-entry-who="exhibitor" hidden>
+                <p class="entry-notice">出店・協賛をご検討の企業さま向けです。</p>
+                <form class="entry-form" method="post" data-entry-type="exhibitor">
+                  <div class="form-input">
+                    <h3 class="entry-form-title" tabindex="-1"><b lang="en">EXHIBITOR ENTRY FORM</b><span>出店のお申し込み</span></h3>
+                    <div class="form-fields">
+                      <label>企業名 <span>必須</span><input name="organization" required autocomplete="organization"></label>
+                      <label>ご担当者名 <span>必須</span><input name="name" required autocomplete="name"></label>
+                      <label>メールアドレス <span>必須</span><input name="email" required type="email" autocomplete="email"></label>
+                      <label>電話番号 <span class="form-optional">任意</span><input name="phone" type="tel" autocomplete="tel"></label>
+                      <label class="form-wide">出店内容 <span>必須</span><textarea name="message" required rows="4" placeholder="出店・協賛の内容やご希望をご記入ください。"></textarea></label>
+                    </div>
+                    <label class="form-consent"><input type="checkbox" name="consent" required value="確認済み">個人情報の取り扱いへの同意</label>
+                    <button class="series-cta entry-submit" type="submit" disabled>
+                      <span class="series-cta-face">
+                        <span class="series-cta-label"><b lang="en">CONFIRM</b><span>入力内容を確認</span></span>
+                        <span class="series-cta-arrow" aria-hidden="true"></span>
+                      </span>
+                    </button>
+                  </div>
+                  <div class="form-confirmation" hidden>
+                    <h3 class="entry-form-title" tabindex="-1">入力内容の確認</h3>
+                    <dl class="form-review"></dl>
+                    <p role="status" data-entry-status></p>
+                    <div class="form-actions">
+                      <button class="button button-dark" type="button" data-entry-edit>入力に戻る</button>
+                      <button class="series-cta entry-submit" type="button" data-entry-confirm>
+                        <span class="series-cta-face">
+                          <span class="series-cta-label"><b lang="en">SEND</b><span>送信する</span></span>
+                          <span class="series-cta-arrow" aria-hidden="true"></span>
+                        </span>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="form-complete" hidden>
+                    <h3 class="entry-form-title" tabindex="-1">出店のお申し込みを受け付けました</h3>
+                    <button class="button button-dark" type="button" data-entry-edit>新しく入力する</button>
+                  </div>
+                </form>
+              </div>
+              <div class="entry-form-panel" id="entry-school" data-entry-who="school" hidden>
+                <p class="entry-notice">学生作品の展示を希望される学校さま向けです。</p>
+                <form class="entry-form" method="post" data-entry-type="school">
+                  <div class="form-input">
+                    <h3 class="entry-form-title" tabindex="-1"><b lang="en">SCHOOL EXHIBITION FORM</b><span>学校展示のお申し込み</span></h3>
+                    <div class="form-fields">
+                      <label>学校名 <span>必須</span><input name="organization" required autocomplete="organization"></label>
+                      <label>ご担当者名 <span>必須</span><input name="name" required autocomplete="name"></label>
+                      <label>メールアドレス <span>必須</span><input name="email" required type="email" autocomplete="email"></label>
+                      <label>電話番号 <span class="form-optional">任意</span><input name="phone" type="tel" autocomplete="tel"></label>
+                      <label class="form-wide">展示内容 <span>必須</span><textarea name="message" required rows="4" placeholder="展示したい作品（ゲーム／イラストなど）や点数をご記入ください。"></textarea></label>
+                    </div>
+                    <label class="form-consent"><input type="checkbox" name="consent" required value="確認済み">個人情報の取り扱いへの同意</label>
+                    <button class="series-cta entry-submit" type="submit" disabled>
+                      <span class="series-cta-face">
+                        <span class="series-cta-label"><b lang="en">CONFIRM</b><span>入力内容を確認</span></span>
+                        <span class="series-cta-arrow" aria-hidden="true"></span>
+                      </span>
+                    </button>
+                  </div>
+                  <div class="form-confirmation" hidden>
+                    <h3 class="entry-form-title" tabindex="-1">入力内容の確認</h3>
+                    <dl class="form-review"></dl>
+                    <p role="status" data-entry-status></p>
+                    <div class="form-actions">
+                      <button class="button button-dark" type="button" data-entry-edit>入力に戻る</button>
+                      <button class="series-cta entry-submit" type="button" data-entry-confirm>
+                        <span class="series-cta-face">
+                          <span class="series-cta-label"><b lang="en">SEND</b><span>送信する</span></span>
+                          <span class="series-cta-arrow" aria-hidden="true"></span>
+                        </span>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="form-complete" hidden>
+                    <h3 class="entry-form-title" tabindex="-1">学校展示のお申し込みを受け付けました</h3>
+                    <button class="button button-dark" type="button" data-entry-edit>新しく入力する</button>
+                  </div>
+                </form>
+              </div>
+              <div class="entry-form-panel" id="entry-contact" data-entry-who="other" hidden>
+                <p class="entry-notice">上記にあてはまらないお問い合わせはこちら。</p>
                 <form class="entry-form" method="post" data-entry-type="inquiry">
                   <div class="form-input">
-                    <h3 class="entry-form-title" tabindex="-1"><b lang="en">CONTACT FORM</b><span>その他問い合わせ</span></h3>
+                    <h3 class="entry-form-title" tabindex="-1"><b lang="en">CONTACT FORM</b><span>その他お問い合わせ</span></h3>
                     <div class="form-fields">
-                      <label class="form-wide">お問い合わせの属性 <span>必須</span><select name="audience" required aria-controls="inquiry-fields"><option value="">選択してください</option><option>企業</option><option>学校</option><option>保護者（一般来場者）</option><option>その他</option></select></label>
+                      <label>お名前 <span>必須</span><input name="name" required autocomplete="name"></label>
+                      <label>メールアドレス <span>必須</span><input name="email" required type="email" autocomplete="email"></label>
+                      <label class="form-wide">お問い合わせ内容 <span>必須</span><textarea name="message" required rows="4"></textarea></label>
                     </div>
-                    <div class="form-fields" id="inquiry-fields" hidden>
-                      <label data-organization-field><b data-organization-label>企業名</b> <span>必須</span><input name="organization" autocomplete="organization" disabled></label>
-                      <label><b data-contact-name>お名前</b> <span>必須</span><input required name="name" autocomplete="name" disabled></label>
-                      <label class="form-wide">メールアドレス <span>必須</span><input required name="email" type="email" autocomplete="email" disabled></label>
-                      <label class="form-wide">お問い合わせ内容 <span>必須</span><textarea required name="message" rows="4" disabled></textarea></label>
-                    </div>
+                    <label class="form-consent"><input type="checkbox" name="consent" required value="確認済み">個人情報の取り扱いへの同意</label>
                     <button class="series-cta entry-submit" type="submit" disabled>
                       <span class="series-cta-face">
                         <span class="series-cta-label"><b lang="en">CONFIRM</b><span>入力内容を確認</span></span>
@@ -842,6 +967,7 @@
                     <button class="button button-dark" type="button" data-entry-edit>新しく入力する</button>
                   </div>
                 </form>
+              </div>
               </div>
             </div>
           </div>
