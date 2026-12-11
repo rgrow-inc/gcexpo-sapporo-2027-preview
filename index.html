@@ -8,9 +8,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&amp;family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" rel="stylesheet">
-    <script type="module" crossorigin src="./assets/home-CQ4bqXqt.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/marquee-CjMbgCpN.js">
-    <link rel="stylesheet" crossorigin href="./assets/marquee-BnwK8my_.css">
+    <script type="module" crossorigin src="./assets/home-CrLTZm42.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/marquee-xYFC7Acr.js">
+    <link rel="stylesheet" crossorigin href="./assets/marquee-Dwz3aEhf.css">
     <title>GCEXPO 2027 Feat. ALGS Sapporo</title>
     <meta name="description" content="2027年1月24日（日）、TKPガーデンシティPREMIUM札幌大通で開催。合同企業説明会、APEX学校対抗戦、ビジネスセミナー、学生作品展示の内容と参加案内を掲載しています。">
     <meta name="robots" content="noindex">
@@ -1072,12 +1072,12 @@
                   <button type="button" data-entry-who="school" aria-pressed="false">学校関係者</button>
                 </div>
                 <div data-entry-kinds>
-                  <p class="entry-step" id="entry-kind-label"><b lang="en">STEP 2</b>お申し込みの種類</p>
+                  <p class="entry-step" id="entry-kind-label"><b lang="en">STEP 2</b>来場する／出場・出展するを選んでください</p>
                   <div class="entry-options entry-kind" role="group" aria-labelledby="entry-kind-label">
-                    <button type="button" data-entry-target="entry-student" data-kind-for="student" aria-pressed="true">来場・企画に参加する</button>
-                    <button type="button" data-entry-target="entry-team" data-kind-for="student" aria-pressed="false">APEX学校対抗戦に出る</button>
-                    <button type="button" data-entry-target="entry-school-visit" data-kind-for="school" aria-pressed="false" hidden>見学・引率</button>
-                    <button type="button" data-entry-target="entry-school" data-kind-for="school" aria-pressed="false" hidden>ゲーム／イラスト展示</button>
+                    <button type="button" data-entry-target="entry-student" data-kind-for="student" aria-pressed="true">来場する<small>見学・観戦・企画に参加</small></button>
+                    <button type="button" data-entry-target="entry-team" data-kind-for="student" aria-pressed="false">出場する<small>APEX学校対抗戦のチーム登録</small></button>
+                    <button type="button" data-entry-target="entry-school-visit" data-kind-for="school" aria-pressed="false" hidden>来場する<small>見学・引率</small></button>
+                    <button type="button" data-entry-target="entry-school" data-kind-for="school" aria-pressed="false" hidden>出展する<small>ゲーム／イラスト展示</small></button>
                   </div>
                 </div>
               <div class="entry-form-panel" id="entry-student" data-entry-who="student">
@@ -1086,12 +1086,14 @@
                     <h3 class="entry-form-title" tabindex="-1"><span class="entry-form-step" lang="en">STEP 3</span><b lang="en">STUDENT ENTRY FORM</b><span class="entry-form-sub">学生の参加申し込み</span></h3>
                     <div class="form-group">
                       <fieldset>
-                      <legend>参加を希望するコンテンツ<span class="field-mark field-optional">複数選択可</span></legend>
+                      <legend>見学・参加を希望するコンテンツ<span class="field-mark field-optional">複数選択可</span></legend>
                       <div class="checks">
                       <label><input type="checkbox" name="program" value="career">合同企業説明会</label>
                       <label><input type="checkbox" name="program" value="seminar">ビジネスセミナー</label>
-                      <label><input type="checkbox" name="program" value="exhibition">ゲーム／イラスト学校展示</label>
+                      <label><input type="checkbox" name="program" value="exhibition">ゲーム／イラスト学校展示（見学）</label>
+                      <label><input type="checkbox" name="program" value="apexWatch">APEX学校対抗戦（観戦）</label>
                       </div>
+                      <p class="field-help entry-side-help">APEX学校対抗戦に出場する方は<a href="#entry-team">チーム登録</a>へ。作品の出展は学校単位です。先生から<a href="#entry-school">学校展示のお申し込み</a>をお願いします。</p>
                       </fieldset>
                     </div>
                     <div class="form-group">
@@ -1143,6 +1145,7 @@
               <div class="entry-form-panel" id="entry-team" data-entry-who="student" hidden>
                 <p class="entry-notice" data-phrase>APEX学校対抗戦は<wbr>3名1チームで<wbr>応募します。<wbr>代表者が、<wbr>メンバー3名分の<wbr>情報を<wbr>まとめて<wbr>登録してください。</p>
                 <p class="entry-notice" data-phrase>参加資格・<wbr>当日の<wbr>持ち物・<wbr>競技ルールは、<a href="./school-battle/"><wbr>募集要項・<wbr>競技ルール</a>を<wbr>ご確認ください。<wbr>応募多数の<wbr>場合は<wbr>抽選となります。</p>
+                <p class="entry-notice" data-phrase>観戦のみの<wbr>方は、<a href="#entry-student"><wbr>来場の<wbr>お申し込み</a>で<wbr>「APEX学校対抗戦<wbr>（観戦）」を<wbr>選んでください。</p>
                 <form class="entry-form" method="post" data-entry-type="team">
                   <div class="form-input">
                     <h3 class="entry-form-title" tabindex="-1"><span class="entry-form-step" lang="en">STEP 3</span><b lang="en">TEAM ENTRY FORM</b><span class="entry-form-sub">学校対抗戦のチーム登録</span></h3>
@@ -1207,6 +1210,11 @@
                   </div>
                   <div class="form-complete" hidden>
                     <h3 class="entry-form-title" tabindex="-1"><span class="entry-form-thankyou" lang="en" aria-hidden="true">THANK YOU</span><span class="entry-form-thanks">ありがとうございます</span><b>チームを登録しました</b></h3>
+                    <div class="line-join">
+                      <p class="line-join-lead"><b><span class="event-title-phrase">最後に、</span><span class="event-title-phrase">LINEの友だち追加を</span><span class="event-title-phrase">お願いします</span></b>当日のご案内や最新情報は、LINEでお届けします。メンバーの方にも、この友だち追加を共有してください。</p>
+                      <p class="line-join-qr"><img src="images/line-qr.svg" width="148" height="148" alt="LINE友だち追加のQRコード" loading="lazy" decoding="async"><span>スマートフォンで読み取ってください</span></p>
+                      <a class="entry-submit" href="https://liff.line.me/2008496047-d1oKjAke/landing?follow=%40300paxuz&amp;lp=sgzakQ&amp;liff_id=2008496047-d1oKjAke" target="_blank" rel="noopener">LINEで友だち追加<span class="series-cta-arrow" aria-hidden="true"></span></a>
+                    </div>
                     <button class="entry-back" type="button" data-entry-edit>新しく入力する</button>
                   </div>
                 </form>
@@ -1331,7 +1339,7 @@
                 </form>
               </div>
               <div class="entry-form-panel" id="entry-school" data-entry-who="school" hidden>
-                <p class="entry-notice">学生作品の展示を希望される学校さま向けです。</p>
+                <p class="entry-notice">学生作品の展示（出展）を希望される学校さま向けです。展示の見学・引率は<a href="#entry-school-visit">来場のお申し込み</a>へ。</p>
                 <form class="entry-form" method="post" data-entry-type="school">
                   <div class="form-input">
                     <h3 class="entry-form-title" tabindex="-1"><span class="entry-form-step" lang="en">STEP 3</span><b lang="en">SCHOOL EXHIBITION FORM</b><span class="entry-form-sub">学校展示のお申し込み</span></h3>
